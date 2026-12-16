@@ -4,7 +4,7 @@
   "name": "Nextcloud Desktop",
   "description": "Synchronize files with a Nextcloud server.",
   "version": "34.0.3",
-  "image": "ghcr.io/containerpak/nextcloud@sha256:4c6f200a9ac73d265e5a52fabc842601d194f30a9473a8f4a6555236ecbf479d",
+  "image": "ghcr.io/containerpak/nextcloud@sha256:0c9f0d7e55537dd8f471bcb4874afafb51695aca22dbadbc977c2a8fd68c2008",
   "binaries": [
     "/usr/bin/nextcloud"
   ],
